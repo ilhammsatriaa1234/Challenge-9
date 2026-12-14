@@ -1,4 +1,6 @@
-CREATE DATABASE IF NOT EXISTS perpustakaan CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+CREATE DATABASE IF NOT EXISTS perpustakaan 
+CHARACTER SET utf8mb4 
+COLLATE utf8mb4_unicode_ci;
 USE perpustakaan;
 
 CREATE TABLE kategori (
@@ -30,4 +32,5 @@ INSERT INTO buku (kategori_id, judul, penulis, tahun, stok) VALUES
 (2, 'Filosofi Teras', 'Henry Manampiring', 2018, 4),
 (1, 'Laut Bercerita', 'Leila S. Chudori', 2017, 2),
 (3, 'Clean Code', 'Robert C. Martin', 2008, 1),
-(3, 'PHP & MySQL', 'Jon Duckett', 2022, 0);
+(1, 'Kembalinya Kekasihku', 'Ngurah Aja', 2022, 1),
+(, 'Menunggu Kekasihku Kembali Dari Toilet', 'Ngurah Aja', 2023, 1);
